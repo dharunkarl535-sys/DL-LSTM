@@ -35,10 +35,8 @@ Build a bidirectional LSTM model for sequence tagging.
 
 Train the model over multiple epochs, tracking loss.
 
-### Name: THARUN V
-
-### Register Number: 212224230290
-
+### Name: PARTHIPAN M
+### Register Number: 212225040294
 ## PROGRAM
 ```PYTHON
 import pandas as pd
