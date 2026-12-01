@@ -35,8 +35,8 @@ Build a bidirectional LSTM model for sequence tagging.
 
 Train the model over multiple epochs, tracking loss.
 
-### Name: PARTHIPAN M
-### Register Number: 212225040294
+### Name: DHARUN A
+### Register Number: 212225220026
 ## PROGRAM
 ```PYTHON
 import pandas as pd
@@ -281,8 +281,8 @@ train_losses, val_losses = train_model(
 evaluate_model(model, test_loader)
 
 # Plot loss
-print("Name: PARTHIPAN M")
-print("Register Number: 212225040294")
+print("Name: DHARUN A")
+print("Register Number: 212225220026")
 
 history_df = pd.DataFrame({
     "loss": train_losses,
@@ -308,8 +308,8 @@ with torch.no_grad():
 preds = torch.argmax(output, dim=-1).squeeze(0).cpu().numpy()
 true = y_test[i].numpy()
 
-print("\nName: PARTHIPAN M")
-print("Register Number: 212225040294")
+print("\nName: DHARUN A")
+print("Register Number: 212225220026")
 
 print("{:<15} {:<10} {}".format(
     "Word", "True", "Pred"
